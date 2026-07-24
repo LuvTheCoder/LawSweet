@@ -1,0 +1,30 @@
+{
+  "case_name": "Devendra Sharma vs Alok Sharma",
+  "court": "Supreme Court",
+  "court_name": "Supreme Court of India",
+  "year": 2021,
+  "citation": "(2021) 12 SCC 601",
+  "legal_issues": [
+    "ancestral property partition",
+    "disputed will validity",
+    "Hindu Succession Act coparcenary"
+  ],
+  "case_type": "civil",
+  "applicable_acts": [
+    "Hindu Succession Act 1956",
+    "Indian Evidence Act 1872"
+  ],
+  "applicable_sections": [
+    "Section 6",
+    "Section 68"
+  ],
+  "keywords": [
+    "coparcenary",
+    "partition suit",
+    "disputed will",
+    "attesting witness",
+    "judicial copilot"
+  ],
+  "holding": "Will declared unproven. Equal partition decree granted among all coparceners including daughters.",
+  "ratio": "Proving suspicious circumstances surrounding execution of a will requires thorough scrutiny of attesting witness testimony."
+}

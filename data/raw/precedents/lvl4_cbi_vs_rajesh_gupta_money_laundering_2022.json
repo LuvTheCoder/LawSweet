@@ -1,0 +1,33 @@
+{
+  "case_name": "Central Bureau of Investigation vs Rajesh Gupta",
+  "court": "Supreme Court",
+  "court_name": "Supreme Court of India",
+  "year": 2022,
+  "citation": "(2022) 10 SCC 401",
+  "legal_issues": [
+    "PMLA money laundering",
+    "cross-border hawala",
+    "intercepted electronic logs",
+    "constitutional validity of PMLA Section 45"
+  ],
+  "case_type": "criminal",
+  "applicable_acts": [
+    "Prevention of Money Laundering Act 2002",
+    "Bharatiya Sakshya Adhiniyam 2023",
+    "Constitution of India"
+  ],
+  "applicable_sections": [
+    "Section 3 PMLA",
+    "Section 45 PMLA",
+    "Article 21"
+  ],
+  "keywords": [
+    "money laundering",
+    "hawala",
+    "constitutional validity",
+    "twin bail conditions",
+    "complex litigation"
+  ],
+  "holding": "Bail application referred to Constitution Bench. High-risk complex criminal trial.",
+  "ratio": "High-stakes financial fraud involving international transactions and constitutional validity of statutory bail thresholds falls under Level 4 Complex Litigation."
+}

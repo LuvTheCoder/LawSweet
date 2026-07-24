@@ -1,0 +1,28 @@
+{
+  "case_name": "Ramesh Chandra vs Suresh Kumar",
+  "court": "High Court",
+  "court_name": "High Court of Judicature at Allahabad",
+  "year": 2022,
+  "citation": "2022 SCC OnLine All 412",
+  "legal_issues": [
+    "commercial lease non-payment",
+    "eviction notice",
+    "Transfer of Property Act Section 106"
+  ],
+  "case_type": "civil",
+  "applicable_acts": [
+    "Transfer of Property Act 1882"
+  ],
+  "applicable_sections": [
+    "Section 106",
+    "Section 111"
+  ],
+  "keywords": [
+    "rent eviction",
+    "lease termination",
+    "routine adjudication",
+    "notice"
+  ],
+  "holding": "Eviction decree affirmed. Tenant failed to pay rent for 6 months despite 15-day notice.",
+  "ratio": "Where statutory notice under Section 106 TPA is validly served and default in rent is admitted, routine decree for possession follows."
+}

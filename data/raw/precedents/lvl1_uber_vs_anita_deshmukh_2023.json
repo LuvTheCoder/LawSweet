@@ -1,0 +1,29 @@
+{
+  "case_name": "Uber India Systems Pvt Ltd vs Anita Deshmukh",
+  "court": "Lok Adalat",
+  "court_name": "Permanent Lok Adalat Mumbai",
+  "year": 2023,
+  "citation": "PLA/89/2023 (MUM)",
+  "legal_issues": [
+    "cab fare overcharge",
+    "deficiency of service",
+    "Lok Adalat settlement"
+  ],
+  "case_type": "consumer",
+  "applicable_acts": [
+    "Consumer Protection Act 2019",
+    "Legal Services Authorities Act 1987"
+  ],
+  "applicable_sections": [
+    "Section 22C",
+    "Section 80"
+  ],
+  "keywords": [
+    "cab overcharge",
+    "lok adalat",
+    "settlement",
+    "refund"
+  ],
+  "holding": "Settled in Permanent Lok Adalat. Overcharged fare of Rs 850 refunded.",
+  "ratio": "Lok Adalat possesses jurisdiction to record binding settlements in public utility service disputes."
+}

@@ -1,0 +1,28 @@
+{
+  "case_name": "Zomato Ltd vs Rahul Verma",
+  "court": "District Consumer Forum",
+  "court_name": "District Consumer Forum Bangalore",
+  "year": 2022,
+  "citation": "DCF/112/2022 (BLR)",
+  "legal_issues": [
+    "food delivery overcharge",
+    "wrong order delivery",
+    "pre-litigation settlement"
+  ],
+  "case_type": "consumer",
+  "applicable_acts": [
+    "Consumer Protection Act 2019"
+  ],
+  "applicable_sections": [
+    "Section 2(11)",
+    "Section 80"
+  ],
+  "keywords": [
+    "food delivery",
+    "refund",
+    "settlement",
+    "mediation"
+  ],
+  "holding": "Resolved at pre-litigation stage. Opposite party refunded Rs 1,500.",
+  "ratio": "Small-value service delivery grievances are ideally resolved via alternative dispute resolution (ADR) or Lok Adalat."
+}

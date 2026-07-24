@@ -1,0 +1,30 @@
+{
+  "case_name": "Union Bank of India vs Religare Finvest Ltd",
+  "court": "NCLAT",
+  "court_name": "National Company Law Appellate Tribunal",
+  "year": 2023,
+  "citation": "Company Appeal (AT) (Insolvency) No. 410 of 2023",
+  "legal_issues": [
+    "corporate insolvency CIRP",
+    "financial creditor priority",
+    "IBC Section 7"
+  ],
+  "case_type": "civil",
+  "applicable_acts": [
+    "Insolvency and Bankruptcy Code 2016"
+  ],
+  "applicable_sections": [
+    "Section 7",
+    "Section 14",
+    "Section 53"
+  ],
+  "keywords": [
+    "insolvency",
+    "financial creditor",
+    "moratorium",
+    "resolution plan",
+    "judicial copilot"
+  ],
+  "holding": "Adjudicating authority order reversed. Resolution plan directed for reconsideration.",
+  "ratio": "Commercial wisdom of Committee of Creditors is paramount but subject to strict compliance with Section 30(2) IBC."
+}

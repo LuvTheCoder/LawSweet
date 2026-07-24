@@ -1,0 +1,29 @@
+{
+  "case_name": "ABC Corp Ltd vs XYZ Pvt Ltd",
+  "court": "District Court",
+  "court_name": "Commercial Court Mumbai",
+  "year": 2021,
+  "citation": "COMSS/45/2021 (MUM)",
+  "legal_issues": [
+    "breach of contract",
+    "unpaid invoices",
+    "Sale of Goods Act Section 55"
+  ],
+  "case_type": "civil",
+  "applicable_acts": [
+    "Sale of Goods Act 1930",
+    "Indian Contract Act 1872"
+  ],
+  "applicable_sections": [
+    "Section 55",
+    "Section 73"
+  ],
+  "keywords": [
+    "unpaid invoices",
+    "commercial suit",
+    "breach of contract",
+    "routine adjudication"
+  ],
+  "holding": "Summary decree passed for Rs 18,50,000 plus 9% interest for goods supplied.",
+  "ratio": "Unpaid commercial invoices backed by purchase orders and delivery receipts warrant routine summary judgment."
+}

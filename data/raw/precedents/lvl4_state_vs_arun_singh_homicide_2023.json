@@ -1,0 +1,32 @@
+{
+  "case_name": "State of Punjab vs Arun Singh",
+  "court": "High Court",
+  "court_name": "High Court of Punjab & Haryana",
+  "year": 2023,
+  "citation": "2023 SCC OnLine P&H 3201",
+  "legal_issues": [
+    "murder conspiracy",
+    "Section 103 BNS 2023",
+    "disputed DNA forensic evidence",
+    "chain of custody",
+    "capital punishment risk"
+  ],
+  "case_type": "criminal",
+  "applicable_acts": [
+    "Bharatiya Nyaya Sanhita 2023",
+    "Bharatiya Sakshya Adhiniyam 2023"
+  ],
+  "applicable_sections": [
+    "Section 103 BNS",
+    "Section 61 BSA"
+  ],
+  "keywords": [
+    "homicide",
+    "murder trial",
+    "forensic DNA",
+    "chain of custody",
+    "complex litigation"
+  ],
+  "holding": "Death sentence reference rejected. Conviction commuted to life imprisonment based on doubtful chain of custody.",
+  "ratio": "Capital offences involving circumstantial DNA evidence and contested chain of custody require full judicial trial (Level 4)."
+}

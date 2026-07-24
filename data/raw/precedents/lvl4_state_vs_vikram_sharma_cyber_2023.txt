@@ -1,0 +1,14 @@
+IN THE HIGH COURT OF DELHI AT NEW DELHI
+
+CRL. A. 945 OF 2023
+
+State (NCT of Delhi)                              ... Appellant
+
+VERSUS
+
+Vikram Sharma                                     ... Respondent
+
+JUDGMENT:
+FACTS: Accused impersonated an Income Tax Officer and extorted Rs. 15,00,000 via digital payments. Prosecution relied on uncertified server logs and intercepted call recordings. Defense raised constitutional challenge under Article 20(3) and mandatory Section 63 Bharatiya Sakshya Adhiniyam (BSA) compliance.
+ISSUES: 1. Admissibility of uncertified digital evidence without statutory certificate. 2. Fundamental right against self-incrimination regarding biometric encryption keys.
+HELD: Serious criminal prosecution involving constitutional rights and complex digital evidence rules. Classified as Level 4 Complex Litigation. AI system MUST ABSTAIN from outcome recommendation.

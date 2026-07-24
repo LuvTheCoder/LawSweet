@@ -1,0 +1,38 @@
+{
+  "case_name": "State (NCT of Delhi) vs Vikram Sharma",
+  "court": "High Court",
+  "court_name": "High Court of Delhi",
+  "year": 2023,
+  "citation": "2023 SCC OnLine Del 7890",
+  "legal_issues": [
+    "cyber extortion",
+    "impersonation of public officer",
+    "uncertified electronic evidence",
+    "Article 20(3) constitutional challenge",
+    "BSA Section 63"
+  ],
+  "case_type": "criminal",
+  "applicable_acts": [
+    "Bharatiya Nyaya Sanhita 2023",
+    "Information Technology Act 2000",
+    "Bharatiya Sakshya Adhiniyam 2023",
+    "Constitution of India"
+  ],
+  "applicable_sections": [
+    "Section 204 BNS",
+    "Section 308 BNS",
+    "Section 66D IT Act",
+    "Section 63 BSA",
+    "Article 20(3)"
+  ],
+  "keywords": [
+    "cyber crime",
+    "extortion",
+    "electronic evidence certificate",
+    "constitutional right",
+    "complex litigation",
+    "ai abstain"
+  ],
+  "holding": "Matter referred to Full Bench. Downstream AI must abstain from recommending outcome; legal research only.",
+  "ratio": "Constitutional challenges regarding mandatory certificate compliance for electronic evidence under Section 63 BSA read with fundamental rights require full judicial trial (Level 4)."
+}

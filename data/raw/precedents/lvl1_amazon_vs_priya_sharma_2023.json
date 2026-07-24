@@ -1,0 +1,31 @@
+{
+  "case_name": "Amazon Seller Services Pvt Ltd vs Priya Sharma",
+  "court": "District Consumer Commission",
+  "court_name": "District Consumer Disputes Redressal Commission",
+  "year": 2023,
+  "citation": "CC/245/2023 (Delhi)",
+  "legal_issues": [
+    "defective smart watch",
+    "refund request",
+    "pre-litigation settlement",
+    "consumer protection"
+  ],
+  "case_type": "consumer",
+  "applicable_acts": [
+    "Consumer Protection Act 2019"
+  ],
+  "applicable_sections": [
+    "Section 2(11)",
+    "Section 38",
+    "Section 80"
+  ],
+  "keywords": [
+    "refund",
+    "settlement",
+    "defective product",
+    "lok adalat",
+    "consumer dispute"
+  ],
+  "holding": "Dispute referred to pre-litigation mediation. Seller agreed to full refund of Rs 12,000.",
+  "ratio": "Minor consumer claims involving defective products without complex evidence should be settled through early mediation under Section 80 CPA 2019."
+}

@@ -1,0 +1,27 @@
+{
+  "case_name": "National Insurance Co Ltd vs Sunita Gupta",
+  "court": "High Court",
+  "court_name": "High Court of Punjab & Haryana",
+  "year": 2023,
+  "citation": "2023 SCC OnLine P&H 881",
+  "legal_issues": [
+    "motor accident claim",
+    "compensation calculation",
+    "survivor dependency"
+  ],
+  "case_type": "civil",
+  "applicable_acts": [
+    "Motor Vehicles Act 1988"
+  ],
+  "applicable_sections": [
+    "Section 166",
+    "Section 168"
+  ],
+  "keywords": [
+    "MACT claim",
+    "compensation multiplier",
+    "routine adjudication"
+  ],
+  "holding": "Compensation enhanced according to standard multiplier formula laid down in Pranay Sethi.",
+  "ratio": "MACT compensation claims follow established mathematical multiplier formulas and settled precedent rules."
+}

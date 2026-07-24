@@ -1,0 +1,29 @@
+{
+  "case_name": "Rajesh Mehta vs Vikram Sharma",
+  "court": "High Court",
+  "court_name": "High Court of Delhi",
+  "year": 2023,
+  "citation": "2023 SCC OnLine Del 1089",
+  "legal_issues": [
+    "cheque dishonour",
+    "Section 138 NI Act",
+    "statutory presumption Section 139"
+  ],
+  "case_type": "criminal",
+  "applicable_acts": [
+    "Negotiable Instruments Act 1881"
+  ],
+  "applicable_sections": [
+    "Section 138",
+    "Section 139",
+    "Section 141"
+  ],
+  "keywords": [
+    "cheque bounce",
+    "insufficient funds",
+    "presumption",
+    "routine adjudication"
+  ],
+  "holding": "Conviction under Section 138 NI Act upheld. Cheque dishonoured due to insufficient funds.",
+  "ratio": "Under Section 139 NI Act, law presumes cheque was issued for legally enforceable debt unless accused rebuts presumption with evidence."
+}

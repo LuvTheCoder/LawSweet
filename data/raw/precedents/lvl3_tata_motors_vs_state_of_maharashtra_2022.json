@@ -1,0 +1,29 @@
+{
+  "case_name": "Tata Motors Ltd vs State of Maharashtra",
+  "court": "High Court",
+  "court_name": "High Court of Judicature at Bombay",
+  "year": 2022,
+  "citation": "2022 SCC OnLine Bom 1540",
+  "legal_issues": [
+    "industrial land lease condition",
+    "environmental clearance",
+    "conflicting administrative orders"
+  ],
+  "case_type": "civil",
+  "applicable_acts": [
+    "Environment Protection Act 1986",
+    "Maharashtra Land Revenue Code 1966"
+  ],
+  "applicable_sections": [
+    "Section 3",
+    "Section 44"
+  ],
+  "keywords": [
+    "industrial lease",
+    "environmental clearance",
+    "judicial copilot",
+    "conflicting orders"
+  ],
+  "holding": "Administrative cancellation order set aside. Matter remanded with detailed guidelines.",
+  "ratio": "Where administrative bodies issue conflicting regulatory orders, detailed judicial copilot synthesis of environmental and property statutes is required."
+}

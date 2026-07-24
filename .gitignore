@@ -1,0 +1,10 @@
+.env
+data/vectorstore/
+data/processed/
+data/.embedding_cache/
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+dist/
+.pytest_cache/

@@ -1,0 +1,33 @@
+{
+  "case_name": "Peoples Union for Civil Liberties vs Union of India",
+  "court": "Supreme Court",
+  "court_name": "Supreme Court of India",
+  "year": 2023,
+  "citation": "(2023) 5 SCC 1",
+  "legal_issues": [
+    "digital surveillance",
+    "right to privacy Article 21",
+    "encrypted communications interception",
+    "public interest litigation"
+  ],
+  "case_type": "government",
+  "applicable_acts": [
+    "Information Technology Act 2000",
+    "Telegraph Act 1885",
+    "Constitution of India"
+  ],
+  "applicable_sections": [
+    "Section 69 IT Act",
+    "Article 19(1)(a)",
+    "Article 21"
+  ],
+  "keywords": [
+    "privacy",
+    "surveillance",
+    "fundamental rights",
+    "constitutional bench",
+    "complex litigation"
+  ],
+  "holding": "Independent technical committee constituted. State surveillance powers subjected to strict judicial oversight.",
+  "ratio": "Public interest litigation challenging state surveillance and fundamental rights under Article 21 represents core Level 4 Complex Litigation."
+}

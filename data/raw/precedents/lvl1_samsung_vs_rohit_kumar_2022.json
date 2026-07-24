@@ -1,0 +1,28 @@
+{
+  "case_name": "Samsung India Electronics vs Rohit Kumar",
+  "court": "District Consumer Commission",
+  "court_name": "District Consumer Commission Chandigarh",
+  "year": 2022,
+  "citation": "CC/512/2022 (CHD)",
+  "legal_issues": [
+    "defective refrigerator",
+    "warranty repair",
+    "compromise settlement"
+  ],
+  "case_type": "consumer",
+  "applicable_acts": [
+    "Consumer Protection Act 2019"
+  ],
+  "applicable_sections": [
+    "Section 38",
+    "Section 80"
+  ],
+  "keywords": [
+    "appliance defect",
+    "warranty",
+    "repair",
+    "settlement"
+  ],
+  "holding": "Opposite party replaced compressor free of cost and paid Rs 2,000 towards costs.",
+  "ratio": "Warranty repair claims without legal ambiguity are suitable for Level 1 immediate compromise."
+}

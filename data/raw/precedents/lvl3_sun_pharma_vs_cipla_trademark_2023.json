@@ -1,0 +1,31 @@
+{
+  "case_name": "Sun Pharma Laboratories vs Cipla Ltd",
+  "court": "High Court",
+  "court_name": "High Court of Delhi",
+  "year": 2023,
+  "citation": "2023 SCC OnLine Del 4410",
+  "legal_issues": [
+    "pharma trademark infringement",
+    "deceptive similarity",
+    "passing off",
+    "public health safety"
+  ],
+  "case_type": "civil",
+  "applicable_acts": [
+    "Trade Marks Act 1999"
+  ],
+  "applicable_sections": [
+    "Section 29",
+    "Section 30",
+    "Section 135"
+  ],
+  "keywords": [
+    "trademark",
+    "deceptive similarity",
+    "pharma",
+    "judicial copilot",
+    "injunction"
+  ],
+  "holding": "Interim injunction granted. Mark held deceptively similar creating likelihood of confusion.",
+  "ratio": "In pharmaceutical trademark cases, stricter standards of deceptive similarity apply due to potential public health hazards."
+}
