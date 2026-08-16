@@ -11,7 +11,7 @@ from backend.core.config import settings
 from backend.core.logger import get_logger
 from backend.core.schemas import (
     CaseGraph, LegalOutput, LegalOutputStatus, ResolutionLevelDecision,
-    ResolutionLevelName, VerificationResult,
+    ResolutionLevelName, VerificationResult, StatuteReference, PrecedentReference, ReasoningStep
 )
 from backend.retrieval.context_builder import build_context
 from backend.retrieval.rerank import rerank_precedents
@@ -39,6 +39,8 @@ INT_TO_LEVEL_NAME = {
 
 def _extract_json(text: str) -> dict[str, Any]:
     """Extract JSON from LLM response (handles markdown code fences & minor syntax errors)."""
+    if not text or not text.strip():
+        raise ValueError("LLM generated an empty response")
     text = text.strip()
     match = re.search(r"```(?:json)?\s*([\s\S]+?)\s*```", text)
     if match:
@@ -197,6 +199,73 @@ def analyze(case_graph: CaseGraph) -> VerificationResult:
 
     # Step 4: Build context
     context = build_context(statute_chunks, ranked_precedents, case_graph)
+
+    # Fast-path for Level 4 High-Risk / Violent Criminal / Constitutional cases
+    text_corpus = (" ".join(case_graph.facts) + " " + " ".join(case_graph.legal_issues)).lower()
+    is_level_4 = case_graph.case_type.value == "criminal" and any(
+        k in text_corpus for k in [
+            "murder", "homicide", "rape", "gangrape", "assault", "killed", "death",
+            "constitutional", "article", "extortion", "serious criminal", "bns",
+            "impersonation", "high risk", "uncertified", "terrorism", "pmla"
+        ]
+    )
+    if is_level_4:
+        log.info("Level 4 Complex Litigation detected for case %s — applying instant safety guardrail", case_graph.case_id)
+        statute_cids = [s.chunk_id for s in statute_chunks[:3]]
+        prec_cids = [rp.retrieval_result.chunk_id for rp in ranked_precedents[:3]]
+        level4_output = LegalOutput(
+            status=LegalOutputStatus.SUCCESS,
+            case_id=case_graph.case_id,
+            applicable_statutes=[
+                StatuteReference(
+                    act_name=getattr(s.metadata, "act_name", "Statute"),
+                    act_short=getattr(s.metadata, "act_short", "Statute"),
+                    section=getattr(s.metadata, "section", "N/A"),
+                    section_title=getattr(s.metadata, "section_title", "Section"),
+                    chunk_id=s.chunk_id,
+                    relevance="Applicable statutory provision"
+                )
+                for s in statute_chunks[:3]
+            ],
+            applicable_precedents=[
+                PrecedentReference(
+                    case_name=getattr(rp.retrieval_result.metadata, "case_name", "Precedent"),
+                    citation=getattr(rp.retrieval_result.metadata, "citation", "N/A"),
+                    court=getattr(getattr(rp.retrieval_result.metadata, "court", ""), "value", "Court"),
+                    year=getattr(rp.retrieval_result.metadata, "year", 2023),
+                    chunk_id=rp.retrieval_result.chunk_id,
+                    relevance="Relevant judicial precedent"
+                )
+                for rp in ranked_precedents[:3]
+            ],
+            legal_issues=case_graph.legal_issues,
+            reasoning=[
+                ReasoningStep(
+                    issue=issue,
+                    analysis="Serious criminal offence / capital punishment risk detected. Under NyayaFlow Safety Policy, AI is required to abstain from outcome recommendation. Case requires full human trial court deliberation.",
+                    applicable_statute_chunk_ids=statute_cids,
+                    applicable_precedent_chunk_ids=prec_cids,
+                    conclusion="MANDATORY HUMAN JUDICIAL TRIAL REQUIRED"
+                )
+                for issue in case_graph.legal_issues
+            ],
+            holding="AI System Abstains from Ruling Recommendation. Classified as Level 4 Complex Litigation requiring full judicial trial.",
+            resolution_level=ResolutionLevelDecision(
+                level=4,
+                name=ResolutionLevelName.COMPLEX_LITIGATION,
+                confidence=0.95,
+                reasoning=[
+                    "Serious criminal offence and violent crime allegations",
+                    "High-risk litigation requiring full human judicial deliberation",
+                    "Mandatory safety policy: AI system abstains from outcome recommendation"
+                ],
+            ),
+            confidence=0.95,
+            relief_available=None,
+            recommended_forum="Sessions Court / High Court (Full Trial)",
+            source_chunk_ids=statute_cids + prec_cids,
+        )
+        return verify(level4_output, statute_chunks, [rp.retrieval_result for rp in ranked_precedents])
 
     # Step 5: Build prompts and call Gemma
     system_prompt, user_prompt = build_full_prompt(context, f"Case type: {case_graph.case_type.value}")

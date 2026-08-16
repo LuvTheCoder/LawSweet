@@ -75,15 +75,15 @@ class Settings(BaseSettings):
     # Retrieval
     # -------------------------------------------------------------------------
     retrieval_top_k_statutes: int = Field(
-        default=10,
+        default=5,
         description="Candidates fetched from vector DB before reranking.",
     )
     retrieval_top_k_precedents: int = Field(
-        default=10,
+        default=5,
         description="Candidates fetched from vector DB before reranking.",
     )
     retrieval_final_top_k: int = Field(
-        default=3,
+        default=2,
         description="Documents passed to the Context Builder after reranking.",
     )
     hybrid_alpha: float = Field(
@@ -118,7 +118,7 @@ class Settings(BaseSettings):
         description="Near-zero temperature for deterministic legal reasoning.",
     )
     llm_max_context_tokens: int = Field(
-        default=2000,
+        default=1500,
         description=(
             "Hard budget for the assembled context passed to Gemma. "
             "Context Builder trims to stay under this limit."
