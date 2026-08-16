@@ -12,10 +12,10 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
-from backend.config import settings
-from backend.ingest import ingest_directory
-from backend.logger import configure_root_logger, get_logger
-from backend.schemas import DocumentType
+from backend.core.config import settings
+from backend.core.logger import configure_root_logger, get_logger
+from backend.core.schemas import DocumentType
+from backend.ingestion import ingest_directory, ingest_file
 
 configure_root_logger()
 log = get_logger(__name__)
@@ -47,7 +47,7 @@ def main() -> None:
 
     doc_type = DocumentType(args.type)
     path = Path(args.path)
-    result = ingest_directory(path, doc_type, recursive) if path.is_dir() else __import__("backend.ingest", fromlist=["ingest_file"]).ingest_file(path, doc_type)
+    result = ingest_directory(path, doc_type, recursive) if path.is_dir() else ingest_file(path, doc_type)
     log.info("Done: %s", result)
 
 

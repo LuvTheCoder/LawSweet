@@ -5,8 +5,11 @@ from contextlib import asynccontextmanager
 from typing import AsyncIterator
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
-from backend.config import settings
-from backend.logger import configure_root_logger, get_logger
+
+from backend.api import router
+from backend.core import configure_root_logger, get_logger, settings
+from backend.agent import get_llm_client
+from backend.retrieval import get_embedding_model, get_vector_store
 
 log = get_logger(__name__)
 
@@ -16,9 +19,6 @@ async def lifespan(app: FastAPI) -> AsyncIterator[None]:
     configure_root_logger()
     log.info("NyayaFlow Legal Knowledge Layer starting up...")
     # Pre-load singletons at startup (avoids cold-start on first request)
-    from backend.embeddings import get_embedding_model
-    from backend.vectorstore import get_vector_store
-    from backend.llm_client import get_llm_client
     get_vector_store()
     get_embedding_model()
     get_llm_client()
@@ -36,14 +36,11 @@ app = FastAPI(
 
 app.add_middleware(CORSMiddleware, allow_origins=["*"], allow_methods=["*"], allow_headers=["*"])
 
-from backend.routes import router
 app.include_router(router, prefix="/api/v1")
 
 
 @app.get("/health", tags=["infra"])
 async def health() -> dict:
-    from backend.llm_client import get_llm_client
-    from backend.vectorstore import get_vector_store
     store = get_vector_store()
     return {
         "status": "ok",

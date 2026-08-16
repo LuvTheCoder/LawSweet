@@ -1,10 +1,16 @@
 """
 evaluate_retrieval.py — Run retrieval evaluation suite against the demo corpus.
 """
-from backend.embeddings import get_embedding_model
-from backend.evaluation import precision_at_k, recall_at_k, mrr
-from backend.vectorstore import get_vector_store
-from backend.config import settings
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+
+from backend.core.config import settings
+from backend.retrieval.embeddings import get_embedding_model
+from backend.retrieval.evaluation import mrr, precision_at_k, recall_at_k
+from backend.retrieval.vectorstore import get_vector_store
+
 
 def evaluate_sample_queries():
     store = get_vector_store()
